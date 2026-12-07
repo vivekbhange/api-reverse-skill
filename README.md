@@ -41,7 +41,7 @@ spec regenerated from the same capture produces a clean, empty diff.
 ## Install
 
 ```
-/plugin marketplace add vivekbhange-hub/api-reverse-skill
+/plugin marketplace add vivekbhange/api-reverse-skill
 /plugin install api-reverse-skill@api-reverse-skill
 ```
 
